@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import SiteAnalytics from "@/components/SiteAnalytics";
 
 const siteUrl = "https://www.theperformanceengineer.uk";
 
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
         {children}
+        <SiteAnalytics />
       </body>
     </html>
   );

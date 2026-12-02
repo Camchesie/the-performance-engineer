@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <article className="mx-auto max-w-4xl">
         <a href="/" className="text-xs font-black uppercase tracking-[0.25em] text-[#c9a227]">← The Performance Engineer</a>
         <h1 className="mt-8 text-5xl font-black uppercase">Privacy Notice</h1>
-        <p className="mt-5 text-zinc-500">Last updated: 11 November 2026</p>
+        <p className="mt-5 text-zinc-500">Last updated: 2 December 2026</p>
 
         <div className="mt-12 space-y-10 text-lg leading-8 text-zinc-400">
           <section>
@@ -37,6 +37,13 @@ export default function PrivacyPage() {
               <li>→ To improve our products, support content and consultancy services.</li>
               <li>→ To send direct marketing where the law permits and where appropriate, including where you have opted in or where legitimate interests apply to targeted business-to-business marketing.</li>
             </ul>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-black text-white">Website analytics</h2>
+            <p className="mt-4">
+              We use Vercel Web Analytics to understand which public pages people visit and how they find us. It provides aggregate traffic statistics and does not use cookies for page views. We exclude customer portal and purchase confirmation pages from tracking and remove query strings from recorded page URLs.
+            </p>
           </section>
 
           <section>
