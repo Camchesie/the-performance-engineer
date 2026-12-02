@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     ["", 1, "weekly"],
     ["/engineering", 1, "weekly"],
+    ["/engineering/tools/tape-measure", 0.8, "monthly", "2026-12-02"],
     ["/management-data", 1, "weekly"],
     ["/management-data/support", 0.9, "weekly"],
     ["/management-data/support/digital-asset-management-guide", 0.9, "monthly"],
@@ -39,9 +40,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/about", 0.6, "monthly"],
   ] as const;
 
-  return routes.map(([path, priority, changeFrequency]) => ({
+  return routes.map(([path, priority, changeFrequency, lastModified]) => ({
     url: `${base}${path}`,
-    lastModified: new Date("2026-11-11"),
+    lastModified: new Date(lastModified ?? "2026-11-11"),
     changeFrequency,
     priority,
   }));

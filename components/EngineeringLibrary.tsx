@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { engineeringGuides } from "@/lib/engineeringGuides";
 
-const categories = ["All", "Guides", "Downloads", "Everyday Engineering", "Toolkit", "Support"] as const;
+const categories = ["All", "Guides", "Downloads", "Everyday Engineering", "Tools & Buying Guides", "Toolkit", "Support"] as const;
 type Category = (typeof categories)[number];
 
 const resources = [
@@ -20,6 +20,13 @@ const resources = [
     text: "A quick worked example showing why stop frequency and total minutes lost tell different stories.",
     tag: "Everyday Engineering",
     category: "Everyday Engineering",
+  },
+  {
+    href: "/engineering/tools/tape-measure",
+    title: "Which tape measure should you buy?",
+    text: "Choose the right length, blade and markings for DIY or workshop use, and see why the end hook slides.",
+    tag: "Tools & Buying Guides",
+    category: "Tools & Buying Guides",
   },
   {
     href: "#included",
