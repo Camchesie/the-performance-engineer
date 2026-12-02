@@ -1,3 +1,5 @@
+import EngineeringLibrary from "@/components/EngineeringLibrary";
+
 const productSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
@@ -134,34 +136,38 @@ export default async function EngineeringPage({ searchParams }: PageProps) {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_60%_20%,rgba(201,162,39,0.18),transparent_32rem)]" />
         <div className="relative mx-auto max-w-7xl">
           <div className="max-w-5xl">
-            <p className="text-xs font-black uppercase tracking-[0.4em] text-[#c9a227]">PETE Engineering · Toolkit Release 1</p>
-            <h1 className="mt-6 text-5xl font-black uppercase leading-[0.95] md:text-8xl">
-              Investigate. Solve. <span className="text-[#c9a227]">Improve.</span>
+            <h1 className="text-5xl font-black uppercase leading-[0.95] md:text-8xl">
+              Engineering <span className="text-[#c9a227]">Hub</span>
             </h1>
-            <p className="mt-8 max-w-3xl text-xl leading-9 text-zinc-400">
-              Twenty practical engineering tools for fault finding, root-cause analysis, reliability, maintenance and performance improvement — built to be used, not filed away.
+            <p className="mt-6 max-w-2xl text-xl leading-8 text-zinc-300">
+              Practical guides, templates and worked examples for fault finding, maintenance and better engineering decisions.
             </p>
-            <div className="mt-10 flex flex-wrap gap-3 text-xs font-bold uppercase tracking-[0.18em] text-zinc-300">
-              <span className="rounded-full border border-zinc-800 bg-[#0d0d0d] px-4 py-3">20 engineering tools</span>
-              <span className="rounded-full border border-zinc-800 bg-[#0d0d0d] px-4 py-3">Word + Excel + PDF</span>
-              <span className="rounded-full border border-zinc-800 bg-[#0d0d0d] px-4 py-3">One-off purchase</span>
-              <span className="rounded-full border border-zinc-800 bg-[#0d0d0d] px-4 py-3">Release 1 owned for life</span>
-            </div>
-
-            <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-              <a href="/engineering/buy" className="rounded-full bg-[#c9a227] px-8 py-4 text-center text-sm font-black uppercase tracking-widest text-black transition hover:bg-[#e4c45a]">
-                Buy Release 1 — £29.99
-              </a>
-              <a href="#included" className="rounded-full border border-zinc-700 px-8 py-4 text-center text-sm font-bold uppercase tracking-widest transition hover:border-[#c9a227] hover:text-[#c9a227]">
-                See everything included
-              </a>
-            </div>
-            <p className="mt-5 text-sm text-zinc-600">One payment. No subscription required. This release remains yours.</p>
+            <nav aria-label="Engineering shortcuts" className="mt-8 flex flex-wrap gap-3">
+              <a href="#resources" className="rounded-full bg-[#c9a227] px-6 py-3 text-sm font-black text-black hover:bg-[#e4c45a]">Browse resources</a>
+              <a href="/free-engineering-pack" className="rounded-full border border-zinc-600 px-6 py-3 text-sm font-bold hover:border-[#c9a227]">Free downloads</a>
+              <a href="#included" className="rounded-full border border-zinc-600 px-6 py-3 text-sm font-bold hover:border-[#c9a227]">Toolkit · £29.99</a>
+            </nav>
           </div>
         </div>
       </section>
 
       <div className="gold-line" />
+
+      <EngineeringLibrary />
+
+      <section id="downtime-example" className="scroll-mt-24 border-y border-zinc-900 bg-[#080808] px-6 py-14">
+        <article className="mx-auto max-w-7xl">
+          <p className="text-sm font-bold text-[#e4c45a]">Everyday Engineering</p>
+          <h2 className="mt-3 text-3xl font-black md:text-4xl">Which machine actually cost you the most time?</h2>
+          <p className="mt-4 max-w-3xl leading-7 text-zinc-300">
+            Machine A stops ten times for two minutes. Machine B stops once for an hour. A interrupted the team more often, but B lost 60 minutes against A’s 20. If your priority is getting production time back, start by investigating B.
+          </p>
+          <p className="mt-3 max-w-3xl leading-7 text-zinc-300">
+            Log one row per stop with the asset, fault and minutes lost. Rank by total minutes to find the biggest loss, then look at frequency to find repeat faults worth investigating.
+          </p>
+          <a href="/free-engineering-pack" className="mt-5 inline-block font-bold text-[#e4c45a] underline underline-offset-4">Get the free Excel downtime tracker →</a>
+        </article>
+      </section>
 
       <section id="problems" className="px-6 py-24">
         <div className="mx-auto max-w-7xl">
@@ -278,7 +284,6 @@ export default async function EngineeringPage({ searchParams }: PageProps) {
               <div className="mt-9">
                 <a
                   href="/free-engineering-pack"
-                  download
                   className="block rounded-full bg-[#c9a227] px-7 py-4 text-center text-sm font-black uppercase tracking-widest text-black hover:bg-[#e4c45a]"
                 >
                   Download Free Starter Pack
@@ -385,7 +390,7 @@ export default async function EngineeringPage({ searchParams }: PageProps) {
         </div>
       </section>
 
-      <section id="included" className="border-y border-zinc-900 bg-[#080808] px-6 py-24">
+      <section id="included" className="scroll-mt-20 border-y border-zinc-900 bg-[#080808] px-6 py-24">
         <div className="mx-auto max-w-7xl">
           <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#c9a227]">Release 1</p>
           <div className="mt-5 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">

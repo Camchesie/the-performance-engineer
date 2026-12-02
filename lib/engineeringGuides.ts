@@ -1,0 +1,80 @@
+export const engineeringGuides = [
+  {
+    href: "/engineering/support/5-why-template",
+    title: "5 Why Template & Root Cause Analysis Guide",
+    text: "How to run a useful 5 Why without simply blaming the operator, plus a free starter template.",
+    tag: "Root Cause Analysis",
+  },
+  {
+    href: "/engineering/support/oee-calculator-guide",
+    title: "OEE Calculator Guide",
+    text: "How availability, performance and quality combine into OEE — and what each loss is actually telling you.",
+    tag: "Performance",
+  },
+  {
+    href: "/engineering/support/mtbf-mttr-guide",
+    title: "MTBF & MTTR Explained",
+    text: "How to calculate the two core reliability measures, interpret them and avoid misleading comparisons.",
+    tag: "Reliability",
+  },
+  {
+    href: "/engineering/support/repeat-machine-failures",
+    title: "How to Stop Repeat Machine Failures",
+    text: "A practical investigation route from recurring symptom to evidence-supported cause and verified corrective action.",
+    tag: "Fault Finding",
+  },
+  {
+    href: "/engineering/support/downtime-pareto-analysis",
+    title: "Downtime Pareto Analysis",
+    text: "How to turn a messy downtime log into a ranked list of engineering priorities instead of chasing the loudest fault.",
+    tag: "Downtime",
+  },
+  {
+    href: "/engineering/support/fishbone-diagram-engineering-example",
+    title: "Fishbone Diagram for Engineering RCA",
+    text: "How to structure multiple possible causes without mistaking a brainstorm for a confirmed root cause.",
+    tag: "Root Cause Analysis",
+  },
+  {
+    href: "/engineering/support/8d-report-template-guide",
+    title: "8D Report Template Guide",
+    text: "A practical D1–D8 route from team and containment through root cause, permanent action and recurrence prevention.",
+    tag: "Problem Solving",
+  },
+  {
+    href: "/engineering/support/asset-criticality-matrix",
+    title: "Asset Criticality Matrix",
+    text: "Rank equipment by consequence and importance so PM, spares and reliability effort go where they matter most.",
+    tag: "Reliability",
+  },
+  {
+    href: "/engineering/support/pm-effectiveness-review",
+    title: "PM Effectiveness Review",
+    text: "How to tell whether preventive maintenance is actually preventing or detecting the failure modes that matter.",
+    tag: "Maintenance",
+  },
+  {
+    href: "/engineering/support/corrective-action-tracker",
+    title: "Corrective Action Tracker",
+    text: "Build an action system around ownership, dates, completion evidence and effectiveness rather than overdue admin.",
+    tag: "Improvement",
+  },
+  {
+    href: "/engineering/support/engineering-kpi-dashboard",
+    title: "Engineering KPI Dashboard",
+    text: "Choose a focused set of reliability, work-control and operational KPIs that support engineering decisions.",
+    tag: "Engineering Management",
+  },
+  {
+    href: "/engineering/support/why-bearings-keep-failing",
+    title: "Why Bearings Keep Failing",
+    text: "A practical investigation guide covering lubrication, contamination, mounting, alignment, fit, load and electrical damage.",
+    tag: "Fault Finding",
+  },
+  {
+    href: "/engineering/support/conveyor-fault-finding-guide",
+    title: "Conveyor Fault Finding Guide",
+    text: "Troubleshoot tracking, slip, spillage, carryback, bearings, drives and sensors without just resetting the symptom.",
+    tag: "Fault Finding",
+  },
+];

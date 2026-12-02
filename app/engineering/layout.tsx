@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Engineering Toolkit, RCA & Reliability Tools",
+  title: "Engineering Hub | Guides, Templates & Toolkit",
   description:
-    "PETE Engineering Toolkit: practical fault-finding, root-cause analysis, OEE, MTBF, MTTR, downtime, maintenance and reliability tools for engineers.",
+    "Find practical engineering guides, free Excel and Word templates, and the PETE toolkit for downtime, fault finding, reliability and maintenance.",
   alternates: {
     canonical: "/engineering",
   },
   openGraph: {
     type: "website",
     url: "/engineering",
-    title: "PETE Engineering Toolkit — Release 1",
+    title: "PETE Engineering Hub",
     description:
-      "20 practical engineering tools for fault investigation, root-cause analysis, reliability, maintenance and performance improvement.",
+      "Engineering guides, free templates and the PETE Engineering Toolkit.",
     images: ["/pte-logo.png"],
   },
 };
